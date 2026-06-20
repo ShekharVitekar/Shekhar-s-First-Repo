@@ -13,7 +13,7 @@ public class UserCreate {
 		
 		String URL = "https://www.marathishaadi.com/";
 		String Email = "test@test.com";
-		String Password = "1234567890";
+		String Password = "12345678900";
 		String ProfileFor = "Self";
 	
 			String projectPath = System.getProperty("user.dir");
